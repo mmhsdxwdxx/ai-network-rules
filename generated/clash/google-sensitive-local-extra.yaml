@@ -1,0 +1,16 @@
+# NAME: google-sensitive-local-extra
+# GENERATED: true
+# SOURCE: rules/google-sensitive-local-extra.txt
+# DO NOT EDIT: edit the source rule file and rerun scripts/build-rules.js
+payload:
+  - DOMAIN,ogs.google.com
+  - DOMAIN,consent.google.com
+  - DOMAIN,ai.google.dev
+  - DOMAIN,makersuite.google.com
+  - DOMAIN,alkalimakersuite-pa.clients6.google.com
+  - DOMAIN-SUFFIX,bard.google.com
+  - DOMAIN-SUFFIX,generativeai.google
+  - DOMAIN-SUFFIX,deepmind.com
+  - DOMAIN-SUFFIX,deepmind.google
+  - DOMAIN-SUFFIX,proactivebackend-pa.googleapis.com
+  - DOMAIN-SUFFIX,cloudworkstations.dev

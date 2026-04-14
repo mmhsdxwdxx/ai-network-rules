@@ -9,6 +9,7 @@
 
 - `OpenAI / ChatGPT`
 - `Anthropic / Claude`
+- `Google-sensitive`
 
 ## 目录结构
 
@@ -20,6 +21,9 @@ rules/
   anthropic-core.txt
   anthropic-local-extra.txt
   anthropic-optional.txt
+  google-sensitive-core.txt
+  google-sensitive-local-extra.txt
+  google-sensitive-optional.txt
 
 generated/
   surge/
@@ -61,6 +65,9 @@ RULE-SET,https://raw.githubusercontent.com/mmhsdxwdxx/ai-network-rules/main/gene
 
 RULE-SET,https://raw.githubusercontent.com/mmhsdxwdxx/ai-network-rules/main/generated/surge/anthropic-core.list,AI服务
 RULE-SET,https://raw.githubusercontent.com/mmhsdxwdxx/ai-network-rules/main/generated/surge/anthropic-local-extra.list,AI服务
+
+RULE-SET,https://raw.githubusercontent.com/mmhsdxwdxx/ai-network-rules/main/generated/surge/google-sensitive-core.list,Google稳定
+RULE-SET,https://raw.githubusercontent.com/mmhsdxwdxx/ai-network-rules/main/generated/surge/google-sensitive-local-extra.list,Google稳定
 ```
 
 ### Clash

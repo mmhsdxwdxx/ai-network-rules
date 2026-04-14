@@ -1,0 +1,18 @@
+# Google-sensitive stable core set
+DOMAIN,accounts.google.com
+DOMAIN,myaccount.google.com
+DOMAIN,myactivity.google.com
+DOMAIN,mail.google.com
+DOMAIN,google.com
+DOMAIN,www.google.com
+DOMAIN-SUFFIX,gmail.com
+DOMAIN-SUFFIX,googlemail.com
+DOMAIN-SUFFIX,gemini.google.com
+DOMAIN-SUFFIX,ai.google
+DOMAIN-SUFFIX,aistudio.google.com
+DOMAIN-SUFFIX,notebooklm.google.com
+DOMAIN-SUFFIX,jules.google.com
+DOMAIN-SUFFIX,labs.google
+DOMAIN-SUFFIX,codeassist.google
+DOMAIN-SUFFIX,firebase.studio
+DOMAIN-SUFFIX,studio.firebase.google.com

@@ -1,0 +1,2 @@
+# Google-sensitive optional shared-service domains
+DOMAIN-SUFFIX,apis.google.com

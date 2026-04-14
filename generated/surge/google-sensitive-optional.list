@@ -1,0 +1,6 @@
+# NAME: google-sensitive-optional
+# GENERATED: true
+# SOURCE: rules/google-sensitive-optional.txt
+# DO NOT EDIT: edit the source rule file and rerun scripts/build-rules.js
+
+DOMAIN-SUFFIX,apis.google.com
