@@ -1,0 +1,4 @@
+# OpenAI / ChatGPT optional shared-vendor domains
+DOMAIN,js.stripe.com
+DOMAIN-SUFFIX,ct.sendgrid.net
+DOMAIN-SUFFIX,workos.com

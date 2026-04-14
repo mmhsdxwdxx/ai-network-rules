@@ -1,0 +1,12 @@
+# OpenAI / ChatGPT higher-availability exact domains
+DOMAIN,challenges.cloudflare.com
+DOMAIN,cdn.openaimerge.com
+DOMAIN,cdn.workos.com
+DOMAIN,forwarder.workos.com
+DOMAIN,setup.workos.com
+DOMAIN,images.workoscdn.com
+DOMAIN,workos.imgix.net
+DOMAIN,featureassets.org
+DOMAIN,prodregistryv2.org
+DOMAIN-SUFFIX,statsigapi.net
+DOMAIN,rum.browser-intake-datadoghq.com

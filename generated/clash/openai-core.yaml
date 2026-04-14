@@ -1,0 +1,9 @@
+# NAME: openai-core
+# GENERATED: true
+# SOURCE: rules/openai-core.txt
+# DO NOT EDIT: edit the source rule file and rerun scripts/build-rules.js
+payload:
+  - DOMAIN-SUFFIX,openai.com
+  - DOMAIN-SUFFIX,chatgpt.com
+  - DOMAIN-SUFFIX,oaistatic.com
+  - DOMAIN-SUFFIX,oaiusercontent.com

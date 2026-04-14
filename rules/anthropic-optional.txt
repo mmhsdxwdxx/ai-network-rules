@@ -1,0 +1,5 @@
+# Anthropic / Claude optional shared-vendor domains
+DOMAIN,js.stripe.com
+DOMAIN-SUFFIX,workos.com
+DOMAIN,o1158394.ingest.us.sentry.io
+DOMAIN,storage.googleapis.com

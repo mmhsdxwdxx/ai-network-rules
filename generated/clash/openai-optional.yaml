@@ -1,0 +1,8 @@
+# NAME: openai-optional
+# GENERATED: true
+# SOURCE: rules/openai-optional.txt
+# DO NOT EDIT: edit the source rule file and rerun scripts/build-rules.js
+payload:
+  - DOMAIN,js.stripe.com
+  - DOMAIN-SUFFIX,ct.sendgrid.net
+  - DOMAIN-SUFFIX,workos.com

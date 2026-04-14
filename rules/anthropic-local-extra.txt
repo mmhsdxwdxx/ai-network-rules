@@ -1,0 +1,16 @@
+# Anthropic / Claude higher-availability exact domains
+DOMAIN,api.anthropic.com
+DOMAIN,platform.claude.com
+DOMAIN,docs.claude.com
+DOMAIN,support.claude.com
+DOMAIN,status.claude.com
+DOMAIN,downloads.claude.ai
+DOMAIN,bridge.claudeusercontent.com
+DOMAIN,pivot.claude.ai
+DOMAIN,mcp-proxy.anthropic.com
+DOMAIN,console.anthropic.com
+DOMAIN,docs.anthropic.com
+DOMAIN,support.anthropic.com
+DOMAIN,status.anthropic.com
+DOMAIN,www.anthropic.com
+DOMAIN,trust.anthropic.com

@@ -1,0 +1,9 @@
+# NAME: anthropic-optional
+# GENERATED: true
+# SOURCE: rules/anthropic-optional.txt
+# DO NOT EDIT: edit the source rule file and rerun scripts/build-rules.js
+payload:
+  - DOMAIN,js.stripe.com
+  - DOMAIN-SUFFIX,workos.com
+  - DOMAIN,o1158394.ingest.us.sentry.io
+  - DOMAIN,storage.googleapis.com
