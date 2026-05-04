@@ -1,0 +1,7 @@
+# NAME: copilot-core
+# GENERATED: true
+# SOURCE: rules/copilot-core.txt
+# DO NOT EDIT: edit the source rule file and rerun scripts/build-rules.js
+payload:
+  - DOMAIN-SUFFIX,githubcopilot.com
+  - DOMAIN-SUFFIX,copilot.microsoft.com

@@ -10,6 +10,10 @@
 - `OpenAI / ChatGPT`
 - `Anthropic / Claude`
 - `Google-sensitive`
+- `xAI / Grok`
+- `Cursor`
+- `GitHub Copilot`
+- `AI-other`（Perplexity、Mistral、Groq、Poe、Meta AI、Dify、v0、Bolt、Lovable、Character.AI、Cohere、Phind、Clipdrop、OpenArt、Jasper、OpenRouter、Cloudflare AI Gateway）
 
 ## 目录结构
 
@@ -24,6 +28,10 @@ rules/
   google-sensitive-core.txt
   google-sensitive-local-extra.txt
   google-sensitive-optional.txt
+  xai-core.txt
+  cursor-core.txt
+  copilot-core.txt
+  ai-other-core.txt
 
 generated/
   surge/
@@ -68,6 +76,11 @@ RULE-SET,https://raw.githubusercontent.com/mmhsdxwdxx/ai-network-rules/main/gene
 
 RULE-SET,https://raw.githubusercontent.com/mmhsdxwdxx/ai-network-rules/main/generated/surge/google-sensitive-core.list,Google稳定
 RULE-SET,https://raw.githubusercontent.com/mmhsdxwdxx/ai-network-rules/main/generated/surge/google-sensitive-local-extra.list,Google稳定
+
+RULE-SET,https://raw.githubusercontent.com/mmhsdxwdxx/ai-network-rules/main/generated/surge/xai-core.list,AI服务
+RULE-SET,https://raw.githubusercontent.com/mmhsdxwdxx/ai-network-rules/main/generated/surge/cursor-core.list,AI服务
+RULE-SET,https://raw.githubusercontent.com/mmhsdxwdxx/ai-network-rules/main/generated/surge/copilot-core.list,AI服务
+RULE-SET,https://raw.githubusercontent.com/mmhsdxwdxx/ai-network-rules/main/generated/surge/ai-other-core.list,AI服务
 ```
 
 ### Clash

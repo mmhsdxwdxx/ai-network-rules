@@ -1,0 +1,3 @@
+# GitHub Copilot stable core set
+DOMAIN-SUFFIX,githubcopilot.com
+DOMAIN-SUFFIX,copilot.microsoft.com

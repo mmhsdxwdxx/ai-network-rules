@@ -1,0 +1,7 @@
+# NAME: xai-core
+# GENERATED: true
+# SOURCE: rules/xai-core.txt
+# DO NOT EDIT: edit the source rule file and rerun scripts/build-rules.js
+payload:
+  - DOMAIN-SUFFIX,x.ai
+  - DOMAIN-SUFFIX,grok.com

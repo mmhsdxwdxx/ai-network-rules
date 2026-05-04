@@ -1,0 +1,24 @@
+# NAME: ai-other-core
+# GENERATED: true
+# SOURCE: rules/ai-other-core.txt
+# DO NOT EDIT: edit the source rule file and rerun scripts/build-rules.js
+payload:
+  - DOMAIN-SUFFIX,perplexity.ai
+  - DOMAIN-SUFFIX,openrouter.ai
+  - DOMAIN-SUFFIX,poe.com
+  - DOMAIN-SUFFIX,mistral.ai
+  - DOMAIN-SUFFIX,groq.com
+  - DOMAIN-SUFFIX,meta.ai
+  - DOMAIN-SUFFIX,dify.ai
+  - DOMAIN-SUFFIX,v0.app
+  - DOMAIN-SUFFIX,v0.dev
+  - DOMAIN-SUFFIX,bolt.new
+  - DOMAIN-SUFFIX,lovable.dev
+  - DOMAIN-SUFFIX,character.ai
+  - DOMAIN-SUFFIX,cohere.com
+  - DOMAIN-SUFFIX,phind.com
+  - DOMAIN-SUFFIX,clipdrop.co
+  - DOMAIN,api.jetbrains.ai
+  - DOMAIN-SUFFIX,openart.ai
+  - DOMAIN-SUFFIX,jasper.ai
+  - DOMAIN,gateway.ai.cloudflare.com

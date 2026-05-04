@@ -1,0 +1,7 @@
+# NAME: cursor-core
+# GENERATED: true
+# SOURCE: rules/cursor-core.txt
+# DO NOT EDIT: edit the source rule file and rerun scripts/build-rules.js
+
+DOMAIN-SUFFIX,cursor.com
+DOMAIN-SUFFIX,cursor.sh
